@@ -1,0 +1,9 @@
+-- =====================================================================
+-- SRMS - Secure Student Records Management System
+-- Part 1: Encryption at rest
+-- Owner: Mohamed Hussein
+-- Course sections: key hierarchy (DMK, certificate, AES-256 symmetric key),
+--                  encrypted columns, usp_Login, verification queries
+-- =====================================================================
+-- Put your statements below, in the order they run in the install script.
+-- No passwords or connection strings in this file.

@@ -1,0 +1,9 @@
+-- =====================================================================
+-- SRMS - Secure Student Records Management System
+-- Part 6: Users, role requests and Confidential release copies
+-- Owner: Mariam Mohamed
+-- Course sections: user procedures, role request handling, Confidential
+--                  release copies
+-- =====================================================================
+-- Put your statements below, in the order they run in the install script.
+-- No passwords or connection strings in this file.

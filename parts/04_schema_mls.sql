@@ -1,0 +1,9 @@
+-- =====================================================================
+-- SRMS - Secure Student Records Management System
+-- Part 4: Schema and multilevel security
+-- Owner: Abdelaziz Ahmed
+-- Course sections: tables and sample records, classification columns,
+--                  usp_CheckMLSAccess, security profiles
+-- =====================================================================
+-- Put your statements below, in the order they run in the install script.
+-- No passwords or connection strings in this file.

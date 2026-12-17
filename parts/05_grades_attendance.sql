@@ -1,0 +1,9 @@
+-- =====================================================================
+-- SRMS - Secure Student Records Management System
+-- Part 5: Grades, attendance and inference control
+-- Owner: Basant Saleh
+-- Course sections: grade procedures, average and statistics procedures,
+--                  attendance procedures, inference control
+-- =====================================================================
+-- Put your statements below, in the order they run in the install script.
+-- No passwords or connection strings in this file.

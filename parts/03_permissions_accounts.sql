@@ -1,0 +1,9 @@
+-- =====================================================================
+-- SRMS - Secure Student Records Management System
+-- Part 3: Roles, permissions and account management
+-- Owner: Abdullah Hamada
+-- Course sections: database roles, DENY and GRANT, account management
+--                  procedures, the six team accounts
+-- =====================================================================
+-- Put your statements below, in the order they run in the install script.
+-- No passwords or connection strings in this file.
