@@ -4,9 +4,25 @@ A SQL Server database for a student records system, built for the Database Secur
 It implements role-based access control, restricted views, multilevel security with Bell-LaPadula, inference control and encryption at rest.
 Every operation runs through a stored procedure that checks the caller's role and clearance before it touches any data.
 
-## What is in this repository
+## Repository layout
 
-This repository holds one part of the project, the project report and the bonus GUI. The other five parts are kept by their owners: each teammate adds their own file under `parts/` in their own branch and opens a pull request.
+```
+srms-database-security/
+├── README.md
+├── CONTRIBUTING.md
+├── SRMS_Documentation_Report.pdf
+├── gui/
+│   └── SRMS_GUI.py
+└── parts/
+    ├── 01_encryption.sql
+    ├── 02_views.sql
+    ├── 03_permissions_accounts.sql
+    ├── 04_schema_mls.sql
+    ├── 05_grades_attendance.sql
+    └── 06_users_requests.sql
+```
+
+## The six parts
 
 | # | Part | Owner | File |
 |---|------|-------|------|
@@ -17,7 +33,9 @@ This repository holds one part of the project, the project report and the bonus 
 | 5 | Grades, attendance and inference control: grade, average and attendance procedures | Basant Saleh | `parts/05_grades_attendance.sql` |
 | 6 | Users, role requests and Confidential release copies | Mariam Mohamed | `parts/06_users_requests.sql` |
 
-The files under `parts/` are excerpts of one install script, kept in the script's own order.
+Every part file is already in place so each owner can work in their own branch. Files 01 and 03 to 06 hold only a header until their owner fills them in. The files are excerpts of one install script, kept in the script's own order.
+
+How to work on it: see [CONTRIBUTING.md](CONTRIBUTING.md). One branch per person named `part-N-firstname`, edit only your own part file and your own row above, pull request title `Part N — <title>`.
 
 ## My part
 
@@ -34,7 +52,3 @@ The database work it calls lives in the SQL part: the tables, roles, views and p
 ## Report
 
 `SRMS_Documentation_Report.pdf` is the project documentation report: the schema, roles, procedures and the five security models, in SQL Server.
-
-## Contributing
-
-Branch with your name, add only your own file under `parts/`, and open a pull request. Do not edit anyone else's file.
