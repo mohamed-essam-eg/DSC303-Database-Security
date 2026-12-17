@@ -6,7 +6,7 @@ Every operation runs through a stored procedure that checks the caller's role an
 
 ## What is in this repository
 
-This repository holds one part of the project and the project report. The other five parts are kept by their owners: each teammate adds their own file under `parts/` in their own branch and opens a pull request.
+This repository holds one part of the project, the project report and the bonus GUI. The other five parts are kept by their owners: each teammate adds their own file under `parts/` in their own branch and opens a pull request.
 
 | # | Part | Owner | File |
 |---|------|-------|------|
@@ -22,6 +22,14 @@ The files under `parts/` are excerpts of one install script, kept in the script'
 ## My part
 
 `parts/02_views.sql` holds the restricted views and the information-flow procedures: the five views that expose only the columns each role may see, `usp_GetPublicCourses`, and `usp_CheckInformationFlow`, which stops a query from returning data at a higher classification than the caller's clearance.
+
+## Bonus: the GUI
+
+`gui/SRMS_GUI.py` is the bonus interface for the SQL project: a desktop app that connects to `SRMS_DB` and calls the stored procedures, so the same role and clearance checks apply as when the script is used directly.
+
+To run it you need Python 3, `pyodbc`, a Microsoft ODBC Driver for SQL Server, and a connection to the `SRMS_DB` database. Set the server name at the top of the file, then run `python gui/SRMS_GUI.py`.
+
+The database work it calls lives in the SQL part: the tables, roles, views and procedures that the GUI depends on are created by that script, so the GUI is only the interface on top of it.
 
 ## Report
 
