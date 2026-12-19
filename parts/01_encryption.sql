@@ -1,4 +1,4 @@
--- Part 1 of 6 - Encryption at rest: key hierarchy, encrypted columns, usp_Login, verification queries. Author: Mohamed Hussein
+-- Part 1 of 6 - Encryption at rest: key hierarchy, encrypted columns, usp_Login, verification queries. Author: Abdullah Hamada
 -- Course sections: 4.5 Encryption; 3.1-3.6 encrypted columns in the required schema
 
 /* 1. Database and encryption hierarchy: DMK -> certificate -> AES-256 symmetric key */
