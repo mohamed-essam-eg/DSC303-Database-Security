@@ -1,4 +1,4 @@
--- Part 3 of 6 - Roles, permissions and account management. Author: Abdullah Hamada
+-- Part 3 of 6 - Roles, permissions and account management. Author: Mohamed Hussein
 -- Course sections: 4.1 Access Control (RBAC) and its security matrix; 3.6 USERS
 
 /* 5. Database roles, least-privilege DENY permissions, and the demo database principals */
