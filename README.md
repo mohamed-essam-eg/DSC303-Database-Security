@@ -7,7 +7,7 @@ It implements role-based access control, restricted views, multilevel security w
 ## Repository layout
 
 ```
-srms-database-security/
+DSC303-Database-Security/
   README.md
   install/00_install_full.sql          the whole install, 1572 lines
   parts/01_encryption.sql              Abdullah Hamada
